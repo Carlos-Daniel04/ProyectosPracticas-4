@@ -1,0 +1,13 @@
+C:\Users\Carlos\OneDrive\Desktop\Practica 4\ProyectosPracticas-4\Practica 4 Formularios\bin\Debug\Practica 4 Formularios.exe.config
+C:\Users\Carlos\OneDrive\Desktop\Practica 4\ProyectosPracticas-4\Practica 4 Formularios\bin\Debug\Practica 4 Formularios.exe
+C:\Users\Carlos\OneDrive\Desktop\Practica 4\ProyectosPracticas-4\Practica 4 Formularios\bin\Debug\Practica 4 Formularios.pdb
+C:\Users\Carlos\OneDrive\Desktop\Practica 4\ProyectosPracticas-4\Practica 4 Formularios\obj\Debug\Practica 4 Formularios.csproj.AssemblyReference.cache
+C:\Users\Carlos\OneDrive\Desktop\Practica 4\ProyectosPracticas-4\Practica 4 Formularios\obj\Debug\Practica_4_Formularios.Form1.resources
+C:\Users\Carlos\OneDrive\Desktop\Practica 4\ProyectosPracticas-4\Practica 4 Formularios\obj\Debug\Practica_4_Formularios.FormPersonas.resources
+C:\Users\Carlos\OneDrive\Desktop\Practica 4\ProyectosPracticas-4\Practica 4 Formularios\obj\Debug\Practica_4_Formularios.Properties.Resources.resources
+C:\Users\Carlos\OneDrive\Desktop\Practica 4\ProyectosPracticas-4\Practica 4 Formularios\obj\Debug\Practica 4 Formularios.csproj.GenerateResource.cache
+C:\Users\Carlos\OneDrive\Desktop\Practica 4\ProyectosPracticas-4\Practica 4 Formularios\obj\Debug\Practica 4 Formularios.csproj.CoreCompileInputs.cache
+C:\Users\Carlos\OneDrive\Desktop\Practica 4\ProyectosPracticas-4\Practica 4 Formularios\obj\Debug\Practica 4 Formularios.exe
+C:\Users\Carlos\OneDrive\Desktop\Practica 4\ProyectosPracticas-4\Practica 4 Formularios\obj\Debug\Practica 4 Formularios.pdb
+C:\Users\Carlos\OneDrive\Desktop\Practica 4\ProyectosPracticas-4\Practica 4 Formularios\obj\Debug\Practica_4_Formularios.FormDivisas.resources
+C:\Users\Carlos\OneDrive\Desktop\Practica 4\ProyectosPracticas-4\Practica 4 Formularios\obj\Debug\Practica_4_Formularios.FormFibonacci.resources
